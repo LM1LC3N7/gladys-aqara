@@ -159,3 +159,5 @@ jeton courant et est réessayée plus tard).
   est fausse.
 - « une autorisation refusée (restriction d’adresse IP du projet ?) » : les
   réglages IP du projet n’autorisent que d’autres adresses.
+
+Aqara et son logo sont des marques de Lumi United Technology Co., Ltd. Cette intégration est non officielle, sans lien avec Lumi United Technology Co., Ltd. ni approuvée par Lumi United Technology Co., Ltd.

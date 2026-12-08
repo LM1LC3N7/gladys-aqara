@@ -36,6 +36,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; no logo or brand clause in https://www.aqara.com/en/terms/ (general copyright notice only); logo from the site header https://www.aqara.com/wp-content/uploads/2023/03/aqara_logo.svg
 - Version 0.1.0 set by hand (package.json, lock, manifest, `docker_image`).
 - Manifest: categories `protocols`, `lighting`, `environment`; no
   `keywords`; no `countries` (Aqara serves the world through six servers).

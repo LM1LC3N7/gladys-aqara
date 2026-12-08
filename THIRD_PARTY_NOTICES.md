@@ -15,5 +15,4 @@ United Technology Co., Ltd. Only facts of the interface are used (intents,
 headers, the signature rule, return codes, trait codes); no text or code of
 the documentation is reproduced.
 
-Aqara is a trademark of Lumi United Technology Co., Ltd. This integration is
-unofficial and not affiliated with Aqara or Lumi United Technology.
+Aqara and its logo are trademarks of Lumi United Technology Co., Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Lumi United Technology Co., Ltd.

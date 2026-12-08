@@ -29,3 +29,5 @@ npm run mutants          # the guards the tests must defend (slow)
 See [CLAUDE.md](CLAUDE.md) for the rules of the project and
 [TODO.md](TODO.md) for its state. Apache-2.0, see [LICENSE](LICENSE) and
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Aqara and its logo are trademarks of Lumi United Technology Co., Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Lumi United Technology Co., Ltd.

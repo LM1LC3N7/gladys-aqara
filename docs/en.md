@@ -144,3 +144,5 @@ current token and tried again later).
   wrong.
 - "a permission refused (an IP restriction of the project?)": the IP
   settings of the project only allow other addresses.
+
+Aqara and its logo are trademarks of Lumi United Technology Co., Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Lumi United Technology Co., Ltd.
